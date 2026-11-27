@@ -74,7 +74,7 @@
              remote="valkyos"
              groups="pdk-fs,pdk-cw-tvc,sysui-studio"
              upstream="valkyos-17"
-             revision="5aa3858647b64735ccbe40a69ab666f0bb3dce1a" />
+             revision="7ab3a7e6ecb3604540469aef0189fddc4128491c" />
 
     <!-- LineageParts: no LineageOS contributors screen in About phone > Legal. -->
     <remove-project name="LineageOS/android_packages_apps_LineageParts" />
