@@ -76,13 +76,21 @@
              upstream="valkyos-17"
              revision="7ab3a7e6ecb3604540469aef0189fddc4128491c" />
 
+    <!-- lineage-sdk: advanced reboot is enabled by default on clean installs. -->
+    <remove-project name="LineageOS/android_lineage-sdk" />
+    <project path="lineage-sdk"
+             name="android_lineage-sdk"
+             remote="valkyos"
+             upstream="valkyos-17"
+             revision="8cabcfe2301b2261de311e64545da1e99c32b6f1" />
+
     <!-- LineageParts: no LineageOS contributors screen in About phone > Legal. -->
     <remove-project name="LineageOS/android_packages_apps_LineageParts" />
     <project path="packages/apps/LineageParts"
              name="android_packages_apps_LineageParts"
              remote="valkyos"
              upstream="valkyos-17"
-             revision="c5266f2d617d72cc58907f2f91a51f106a223460" />
+             revision="fed4aae023f9501ab4252d9a2a8c60c027e42274" />
 
     <!-- Updater: shows the ValkyOS version (ro.valkyos.version) in its header. -->
     <remove-project name="LineageOS/android_packages_apps_Updater" />
