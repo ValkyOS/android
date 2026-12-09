@@ -65,7 +65,7 @@
              remote="valkyos"
              groups="pdk-cw-fs,pdk-fs,sysui-studio"
              upstream="valkyos-17"
-             revision="279249c5fa25c61e885272479d45e8a57c46db5c" />
+             revision="da529f738e76eb7fe435cee20aae1944753ed536" />
 
     <!-- ValkyOS privacy features in Settings (automatic security reboot toggle). -->
     <remove-project name="LineageOS/android_packages_apps_Settings" />
