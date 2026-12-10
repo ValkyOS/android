@@ -246,7 +246,7 @@
     <project path="external/GmsCompatConfig"
              name="platform_external_GmsCompatConfig"
              remote="grapheneos"
-             revision="774bc68a3a6e949153cd70c457d273466a2e7106" />
+             revision="fc0f96a916f59759c645f219b4f867b9c5e91fed" />
 
     <!--
       GrapheneOS App Store. Follows branch 17 on purpose so a clean sync always
