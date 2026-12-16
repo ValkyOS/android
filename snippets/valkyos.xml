@@ -90,7 +90,7 @@
              name="android_lineage-sdk"
              remote="valkyos"
              upstream="valkyos-17"
-             revision="f0e914bbfaf50d68829f745c611b9a9670d80797" />
+             revision="63999af0001a74b4188e89aec845a23689b97eec" />
 
     <!-- LineageParts: no LineageOS contributors screen in About phone > Legal. -->
     <remove-project name="LineageOS/android_packages_apps_LineageParts" />
