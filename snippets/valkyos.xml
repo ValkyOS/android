@@ -65,7 +65,7 @@
              remote="valkyos"
              groups="pdk-cw-fs,pdk-fs,sysui-studio"
              upstream="valkyos-17"
-             revision="2b469893ae340bef22e1df682d5a02e00b0fd761" />
+             revision="515c07ab431ea546f0309d6e0682d1b02fcd739b" />
 
     <!-- ValkyOS privacy features in Settings (automatic security reboot toggle). -->
     <remove-project name="LineageOS/android_packages_apps_Settings" />
@@ -74,7 +74,7 @@
              remote="valkyos"
              groups="pdk-fs,pdk-cw-tvc,sysui-studio"
              upstream="valkyos-17"
-             revision="b11207756e43774b3a543ea85ebc176314f3afcc" />
+             revision="c7fdb45a1800c579aa1dc3e6c59698034adf4b0e" />
 
     <!-- Lineage health interfaces: configurable charging current control. -->
     <remove-project name="LineageOS/android_hardware_lineage_interfaces" />
