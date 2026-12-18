@@ -74,7 +74,7 @@
              remote="valkyos"
              groups="pdk-fs,pdk-cw-tvc,sysui-studio"
              upstream="valkyos-17"
-             revision="f28bebcae68630603f7b9718a111de53e7a50aca" />
+             revision="b11207756e43774b3a543ea85ebc176314f3afcc" />
 
     <!-- Lineage health interfaces: configurable charging current control. -->
     <remove-project name="LineageOS/android_hardware_lineage_interfaces" />
