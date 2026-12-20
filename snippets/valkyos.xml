@@ -39,7 +39,7 @@
              remote="valkyos"
              groups="pdk,sysui-studio"
              upstream="valkyos-17"
-             revision="e2f4322bce9afbc61ec8903fd50e954c3de6cfac" />
+             revision="35297afb1c5e82c78f97e8e082e3993c8d8790ca" />
 
     <!--
       frameworks/native: LineageOS a96adf2c (2026-11-01 security patch) plus the
@@ -65,7 +65,7 @@
              remote="valkyos"
              groups="pdk-cw-fs,pdk-fs,sysui-studio"
              upstream="valkyos-17"
-             revision="f68edfc2f550c92fed4b6ac66cdb141d77fa6166" />
+             revision="4b43cb7722767f8ef4cce2943843e91d89efa354" />
 
     <!-- ValkyOS privacy features in Settings (automatic security reboot toggle). -->
     <remove-project name="LineageOS/android_packages_apps_Settings" />
@@ -284,4 +284,13 @@
     <project path="system/sepolicy" name="android_system_sepolicy" remote="valkyos"
              groups="pdk" upstream="valkyos-17"
              revision="6a207180b451e74dc49efa76995c3ebd24c0bf56" />
+
+    <!-- ValkyOS: confirmation before opening NFC web links. -->
+    <remove-project name="LineageOS/android_packages_modules_Nfc" />
+    <project path="packages/modules/Nfc"
+             name="android_packages_modules_Nfc"
+             remote="valkyos"
+             groups="pdk-cw-fs,pdk-fs"
+             upstream="valkyos-17"
+             revision="91a2eba615b026e4b5912b3e37253c26bfa09347" />
 </manifest>
