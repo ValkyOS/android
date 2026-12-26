@@ -302,4 +302,12 @@
              groups="pdk"
              upstream="valkyos-17"
              revision="79bb09af733590743c6461ed492a2ce031f9abcb" />
+    <!-- Launcher3: "Clear all" button next to screenshot in recents. -->
+    <remove-project name="LineageOS/android_packages_apps_Launcher3" />
+    <project path="packages/apps/Launcher3"
+             name="android_packages_apps_Launcher3"
+             remote="valkyos"
+             groups="pdk-fs,sysui-studio,pdk-cw-tvc"
+             upstream="valkyos-17"
+             revision="f48d1c26100832576e57477defae2357d6514999" />
 </manifest>
