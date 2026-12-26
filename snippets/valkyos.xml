@@ -19,7 +19,7 @@
     <project path="vendor/valkyos"
              name="android_vendor_valkyos"
              remote="valkyos"
-             revision="69322472ca4ab71e7877e04d3fcf5ee06ba54492" />
+             revision="56e4dc796e782347f3730b10bf7306448823224b" />
 
     <!-- vendor/lineage: the update package drops the lineage- prefix (ValkyOS-<version>.zip). -->
     <remove-project name="LineageOS/android_vendor_lineage" />
@@ -52,7 +52,7 @@
              remote="valkyos"
              groups="pdk,sysui-studio"
              upstream="valkyos-17"
-             revision="fecb116c864c45c523c740f751518b1b3e1af93d" />
+             revision="94af01ffa06ec446f34c2f8e18c9f812e09c14d7" />
 
     <!--
       Sandboxed Google Play (GmsCompat), ported from GrapheneOS.
@@ -106,7 +106,7 @@
              name="android_packages_apps_Updater"
              remote="valkyos"
              upstream="valkyos-17"
-             revision="d4be5978de7def92e32586b75ec9ac981fe1ffa6" />
+             revision="0422ec755edce1f4077e7e9604298ef60f39dda1" />
 
     <!-- Contact Scopes (GrapheneOS): scoped contacts provider and permission screen (also Storage Scopes UI). -->
     <remove-project name="LineageOS/android_packages_providers_ContactsProvider" />
