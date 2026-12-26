@@ -194,13 +194,22 @@
       Per-connection Wi-Fi MAC randomization (GrapheneOS): Wi-Fi module and
       WifiTrackerLib. The device hostname is not sent over DHCP by default.
     -->
+    <!-- ValkyOS: Bluetooth LE L2CAP security and integrity fixes. -->
+    <remove-project name="LineageOS/android_packages_modules_Bluetooth" />
+    <project path="packages/modules/Bluetooth"
+             name="android_packages_modules_Bluetooth"
+             remote="valkyos"
+             groups="pdk"
+             upstream="valkyos-17"
+             revision="ff058a5d1dc2144368bd3c53972192fe6e58579d" />
+
     <remove-project name="LineageOS/android_packages_modules_Wifi" />
     <project path="packages/modules/Wifi"
              name="android_packages_modules_Wifi"
              remote="valkyos"
              groups="pdk-cw-fs,pdk-fs,sysui-studio"
              upstream="valkyos-17"
-             revision="f0daa624fe30afafe25672cb6500405740455dd4" />
+             revision="f96d1f9a47a629b14acd007cbf7f952cef16bd83" />
 
     <remove-project name="platform/frameworks/opt/net/wifi" />
     <project path="frameworks/opt/net/wifi"
