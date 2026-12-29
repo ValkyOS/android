@@ -65,7 +65,7 @@
              remote="valkyos"
              groups="pdk-cw-fs,pdk-fs,sysui-studio"
              upstream="valkyos-17"
-             revision="e9f45ff4f78128f749bd9c48d8027cb308528ffb" />
+             revision="154746d6043f507b0b60a24a98d1dc2ffb665d4a" />
 
     <!-- ValkyOS privacy features in Settings (automatic security reboot toggle). -->
     <remove-project name="LineageOS/android_packages_apps_Settings" />
@@ -74,7 +74,7 @@
              remote="valkyos"
              groups="pdk-fs,pdk-cw-tvc,sysui-studio"
              upstream="valkyos-17"
-             revision="895c77642d9b006e1ef199ea6372e65e16b7d178" />
+             revision="398dd0b0e3fc198504d04984b2479581603ba87b" />
 
     <!-- Lineage health interfaces: configurable charging current control. -->
     <remove-project name="LineageOS/android_hardware_lineage_interfaces" />
@@ -106,7 +106,7 @@
              name="android_packages_apps_Updater"
              remote="valkyos"
              upstream="valkyos-17"
-             revision="68b27f4447ef9fad346f28ee728a0df056416e0b" />
+             revision="338a4ded5c99717f5e7143cf685c2506be6fcb33" />
 
     <!-- Contact Scopes (GrapheneOS): scoped contacts provider and permission screen (also Storage Scopes UI). -->
     <remove-project name="LineageOS/android_packages_providers_ContactsProvider" />
@@ -301,7 +301,7 @@
              remote="valkyos"
              groups="pdk-cw-fs,pdk-fs"
              upstream="valkyos-17"
-             revision="6500a9c87d6a6aa1b094b33455cd64a9ca553414" />
+             revision="584f8be9f01ac179535ad173acde4e5891cfd82e" />
 
     <!-- Conscrypt: hybrid TLS key exchange by default. -->
     <remove-project name="LineageOS/android_external_conscrypt" />
