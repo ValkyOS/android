@@ -100,13 +100,23 @@
              upstream="valkyos-17"
              revision="3b028f3ddf25073269a98a6d35337ad0416b8f2d" />
 
+    <remove-project name="platform/packages/modules/HealthFitness" />
+    <project path="packages/modules/HealthFitness" name="android_packages_modules_HealthFitness" remote="valkyos"
+             groups="pdk-cw-fs,pdk-fs" upstream="valkyos-17"
+             revision="fee608c1529f5337b4901bf49b9e577c4d34f009" />
+
+    <remove-project name="LineageOS/android_packages_apps_DocumentsUI" />
+    <project path="packages/apps/DocumentsUI" name="android_packages_apps_DocumentsUI" remote="valkyos"
+             groups="pdk-cw-fs,pdk-fs" upstream="valkyos-17"
+             revision="280fe9838bfb56d65725a204b946ff2663df86bc" />
+
     <!-- Updater: shows the ValkyOS version (ro.valkyos.version) in its header. -->
     <remove-project name="LineageOS/android_packages_apps_Updater" />
     <project path="packages/apps/Updater"
              name="android_packages_apps_Updater"
              remote="valkyos"
              upstream="valkyos-17"
-             revision="560235a0aa4f22e89d1070141555182fcb6dc794" />
+             revision="12601c67ff9550440a4a20e5155751d8fa423395" />
 
     <!-- Contact Scopes (GrapheneOS): scoped contacts provider and permission screen (also Storage Scopes UI). -->
     <remove-project name="LineageOS/android_packages_providers_ContactsProvider" />
