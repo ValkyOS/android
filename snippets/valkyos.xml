@@ -74,7 +74,7 @@
              remote="valkyos"
              groups="pdk-fs,pdk-cw-tvc,sysui-studio"
              upstream="valkyos-17"
-             revision="398dd0b0e3fc198504d04984b2479581603ba87b" />
+             revision="191a15dc7d75438334b7b10b978ab9357961932a" />
 
     <!-- Lineage health interfaces: configurable charging current control. -->
     <remove-project name="LineageOS/android_hardware_lineage_interfaces" />
@@ -106,7 +106,7 @@
              name="android_packages_apps_Updater"
              remote="valkyos"
              upstream="valkyos-17"
-             revision="338a4ded5c99717f5e7143cf685c2506be6fcb33" />
+             revision="33ad24b7191d1e84b75803f02470011e85be7db6" />
 
     <!-- Contact Scopes (GrapheneOS): scoped contacts provider and permission screen (also Storage Scopes UI). -->
     <remove-project name="LineageOS/android_packages_providers_ContactsProvider" />
