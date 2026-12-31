@@ -116,7 +116,7 @@
              name="android_packages_apps_Updater"
              remote="valkyos"
              upstream="valkyos-17"
-             revision="e59bdf67d3a427a8b59701ff4a0544f95e418533" />
+             revision="cdb2aa0d184057c9b19f879b6ce16d11bf65c6db" />
 
     <!-- Contact Scopes (GrapheneOS): scoped contacts provider and permission screen (also Storage Scopes UI). -->
     <remove-project name="LineageOS/android_packages_providers_ContactsProvider" />
@@ -142,7 +142,7 @@
              remote="valkyos"
              groups="pdk-cw-fs,pdk-fs,sysui-studio"
              upstream="valkyos-17"
-             revision="9759eaae3a801144aa703b4e20379a52e6acff9a" />
+             revision="378cd411d75b3f2d13760109bb0f4a0b1f8b1af9" />
 
     <remove-project name="LineageOS/android_art" />
     <project path="art"
